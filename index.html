@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            background-color: darkslategray;
+            color: yellow;
+            /* padding: 5px; */
+            height: 500px;
+            width: 400px;
+        }
+        .ee{
+            background-color: orange;
+            text-align: left;
+        }
+        .et{
+            background-color: orange;
+            text-align: right;
+
+        }
+        .qw{
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <form>
+            <tr class="ee">
+                <th colspan="2"><label>Sign Up</label></th>
+            </tr>
+            <tr>
+                <th><label>First Name</label></th>
+                <td><input type="text" placeholder="First Name"></td>  
+            </tr>
+            <tr>
+                <th><label>Last Name</label></th>
+                <td><input type="text" placeholder="Last Name"></td>  
+            </tr>
+            <tr>
+                <th>Date Of Birth</th>
+                <td>
+                    <select name="Dob" id="DOB">
+                        <option value="Dob" selected disabled>Date</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                        <option value="">3</option>
+                        <option value="">4</option>
+                        <option value="">5</option>
+                        <option value="">6</option>
+                        <option value="">7</option>
+                        <option value="">8</option>
+                        <option value="">9</option>
+                        <option value="">10</option>
+                    </select >
+                    <select>
+                        <option value="Dob" selected disabled>Month</option>
+                        <option value="">jan</option>
+                        <option value="">feb</option>
+                        <option value="">march</option>
+                        <option value="">april</option>
+                        <option value="">may</option>
+                        <option value="">june</option>
+                        <option value="">july</option>
+                        <option value="">Aug</option>
+                    </select>
+                    <select>
+                        <option value="Dob" selected disabled>Year</option>
+                        <option value="">2000</option>
+                        <option value="">2001</option>
+                        <option value="">2002</option>
+                        <option value="">2003</option>
+                        <option value="">2004</option>
+                        <option value="">2005</option>
+                    </select>
+                </td>
+            </tr>
+                 <tr>
+            <th>Gender</th>
+            <td>
+                <input type="radio" name="gender" id="male">male
+                <input type="radio" name="gender" id="female">female
+                </td>
+                </tr>   
+                <tr>
+                    <th><label>Country</label></th>
+                    <td>
+                        <select name="Country" id="COUNTRY">
+                        <option value="India"selected disabled>Country</option>
+                        <option value="Canada">Canada</option>
+                        <option value="America">America</option>
+                        <option value="America">India</option>
+                        <option value="America">Africa</option>
+                        </select>
+                    </td>
+                </tr>
+                 <tr>
+                <th><label>E-mail</label></th>
+                <td><input type="email" placeholder="Enter email"></td>  
+            </tr>
+             <tr>
+                <th><label>Phone</label></th>
+                <td><input type="number" placeholder="Enter Phone"></td>  
+            </tr>
+             <tr>
+                <th><label>Password</label></th>
+                <td><input type="password"></td>  
+            </tr>
+             <tr>
+                <th><label>Confirm Password</label></th>
+                <td><input type="password"></td>  
+            </tr>
+            <tr class="qw">
+               <td><input type="checkbox"id="agree">
+                <label for="agree">I Agree to the Term</label></td>
+            </tr>
+            <tr class="et">
+                <td colspan="2">
+                <button style="background-color: greenyellow;">submit</button>
+                <button style="background-color: red;">cancel</button>
+                </td>
+            </tr>
+        </form>
+    </table>
+</body>
+</html>
